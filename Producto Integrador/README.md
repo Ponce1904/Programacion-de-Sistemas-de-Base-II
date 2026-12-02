@@ -56,9 +56,9 @@ FROM empleados WHERE salario > 40000 ORDER BY salario DESC;
 ### Compilar y ejecutar
 
 ```bash
-# Clonar el repositorio (el proyecto está en la carpeta "producto integrador")
-git clone https://github.com/GuillermoMacias28/PROGRAMACION-PROYECTOS-BASE-2.git
-cd "PROGRAMACION-PROYECTOS-BASE-2/producto integrador"
+# Clonar el repositorio (el proyecto está en la carpeta "Producto Integrador")
+git clone https://github.com/Ponce1904/Programacion-de-Sistemas-de-Base-II.git
+cd "Programacion-de-Sistemas-de-Base-II/Producto Integrador"
 pip install -r requirements.txt
 
 # Traducir y ejecutar un programa
@@ -88,7 +88,7 @@ antlr4 -Dlanguage=Python3 -visitor -o ../src/generated SQL.g4
 
 ## Estructura del proyecto
 
-Repositorio: https://github.com/GuillermoMacias28/PROGRAMACION-PROYECTOS-BASE-2 (carpeta `producto integrador/`)
+Repositorio: https://github.com/Ponce1904/Programacion-de-Sistemas-de-Base-II (carpeta `Producto Integrador/`)
 
 ```
 producto integrador/
